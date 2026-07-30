@@ -1,0 +1,6 @@
+bin/
+data/
+*.db
+*.log
+*.wal
+.DS_Store
