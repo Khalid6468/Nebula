@@ -1,8 +1,8 @@
 # NebulaStore
 
-A from-scratch, single-node, production-grade SQL RDBMS in Go.
+A SQL RDBMS in Go.
 
-NebulaStore is a learning-and-building project aimed at real engine semantics: fixed-size pages, buffer pool, heap + B+Tree, WAL with ARIES recovery, strict 2PL transactions, and a SQL execution path — not a toy demo.
+NebulaStore is a hobby database project aimed at real engine semantics: fixed-size pages, buffer pool, heap + B+Tree, WAL with ARIES recovery, strict 2PL transactions, and a SQL execution path.
 
 ## Architecture
 
